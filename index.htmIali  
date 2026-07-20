@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading...</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        h1 {
+            font-size: 24px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Processing Data...<br>Please Wait...</h1>
+
+    <script>
+        // This function performs intensive CPU calculations
+        function crashCPU() {
+            let i = 0;
+
+            // A very large loop that continuously performs calculations
+            while (i < 1000000000) {
+                i++;
+
+                // Mathematical operations to keep the processor busy
+                let a = Math.sqrt(i) * Math.pow(i, 2);
+                let b = i % 7;
+            }
+        }
+
+        // Run the function as soon as the page loads
+        window.onload = function() {
+            crashCPU();
+        };
+    </script>
+</body>
+</html>  
+ 
